@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO13@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T170000
+DTEND:20270128T180000
+SUMMARY:Les dysfonctions du voile de l’enfant : bilan et réparation
+LOCATION:Salle 9 - Niv. 3 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Chirurgie Maxillo Faciale / Orthophonie\nTh
+ ème : Pédiatrie\nIntervenant(s) : Marie Eve Lendre\, Natacha Teissier
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Les dysfonctions du voile de l’enfant : bilan et réparation
+END:VALARM
+END:VEVENT
+END:VCALENDAR

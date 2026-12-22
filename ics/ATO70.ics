@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO70@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T113000
+DTEND:20270128T123000
+SUMMARY:Cophose post-opératoire : que faire et comment se préparer à l
+ ’expertise médico-légale ?
+LOCATION:Salle 6 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Divers\nIntervenant(s) : Stéphane 
+ Tringali
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Cophose post-opératoire : que faire et comment se préparer 
+ à l’expertise médico-légale ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

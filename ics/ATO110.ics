@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO110@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T170000
+DTEND:20270128T180000
+SUMMARY:La chirurgie du sinus maxillaire – quelle chirurgie pour quel ob
+ jectif ?
+LOCATION:Salle 5 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Rhinologie\nIntervenant(s) : Philip
+ pe Herman
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:La chirurgie du sinus maxillaire – quelle chirurgie pour que
+ l objectif ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

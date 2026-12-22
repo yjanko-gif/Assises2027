@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AE-05@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T153000
+DTEND:20270128T163000
+SUMMARY:Le BUCS « Bilateral Utricular Collapse Syndrom »
+LOCATION:Salle Equilibre - Niv. 4 - Palais des Festivals et des Congrès\,
+  Cannes
+DESCRIPTION:Catégorie : Equilibre\nThème : Equilibre\nIntervenant(s) : L
+ ydiane Mondot\, Bettina Murcia\, Laurent Tardivet
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Le BUCS « Bilateral Utricular Collapse Syndrom »
+END:VALARM
+END:VEVENT
+END:VCALENDAR

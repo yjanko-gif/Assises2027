@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO91@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T153000
+DTEND:20270128T163000
+SUMMARY:Les vertiges chroniques. Quoi de neuf ?
+LOCATION:Salle 8 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Otologie\nIntervenant(s) : Vincent 
+ Darrouzet
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Les vertiges chroniques. Quoi de neuf ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

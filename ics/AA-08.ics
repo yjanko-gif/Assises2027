@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AA-08@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T100000
+DTEND:20270129T110000
+SUMMARY:Audioprothèses\, implants cochléaires et musique ?
+LOCATION:Salle Audioprothèse - Niv. -1 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Audioprothèse\nThème : Audioprothèse\nInterven
+ ant(s) : Paul Avan
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Audioprothèses\, implants cochléaires et musique ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

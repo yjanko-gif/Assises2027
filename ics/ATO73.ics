@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO73@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T100000
+DTEND:20270128T110000
+SUMMARY:Perception des émotions chez les patients paralysés faciaux
+LOCATION:Salle 3 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Orthophonie\nThème : Orthophonie\nInterven
+ ant(s) : Peggy Gatignol\, Remi Hervochon\, Diane Picard Dubois
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Perception des émotions chez les patients paralysés faciaux
+END:VALARM
+END:VEVENT
+END:VCALENDAR

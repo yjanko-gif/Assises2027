@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AE-03@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T113000
+DTEND:20270128T123000
+SUMMARY:Primo-consultant vertigineux : construction d'un algorithme décis
+ ionnel du kinésithérapeute vestibulaire
+LOCATION:Salle Equilibre - Niv. 4 - Palais des Festivals et des Congrès\,
+  Cannes
+DESCRIPTION:Catégorie : Equilibre\nThème : Equilibre\nIntervenant(s) : D
+ ominique Gerbaulet
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Primo-consultant vertigineux : construction d'un algorithme d
+ écisionnel du kinésithérapeute vestibulaire
+END:VALARM
+END:VEVENT
+END:VCALENDAR

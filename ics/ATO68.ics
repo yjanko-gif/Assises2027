@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO68@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T170000
+DTEND:20270129T180000
+SUMMARY:Photobiomodulation : principes et applications thérapeutiques en 
+ Face et Cou
+LOCATION:Salle 6 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Chirurgie Maxillo Faciale\nThème : Divers\
+ nIntervenant(s) : Rene-Jean Bensadoun\, Fabienne Carre
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Photobiomodulation : principes et applications thérapeutiques
+  en Face et Cou
+END:VALARM
+END:VEVENT
+END:VCALENDAR

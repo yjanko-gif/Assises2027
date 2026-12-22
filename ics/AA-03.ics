@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AA-03@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T113000
+DTEND:20270128T123000
+SUMMARY:Atelier du SDA : Le patient au cœur du parcours de soins : une pr
+ ise en charge éthique\, sans fraude ni désert médical\, pour le prése
+ rver de toute perte de chance
+LOCATION:Salle Audioprothèse - Niv. -1 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Audioprothèse\nThème : Audioprothèse\nInterven
+ ant(s) : Stéphane Gallego\, Nils Morel
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Atelier du SDA : Le patient au cœur du parcours de soins : un
+ e prise en charge éthique\, sans fraude ni désert médical\, pour le pr
+ éserver de toute perte de chance
+END:VALARM
+END:VEVENT
+END:VCALENDAR

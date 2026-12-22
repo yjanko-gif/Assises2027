@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:VI-02@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T140000
+DTEND:20270128T150000
+SUMMARY:Oreilles décollées\, avec ou sans bistouri
+LOCATION:Auditorium Lumière - Niv. 1 - Palais des Festivals et des Congr
+ ès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Pédiatrie\nIntervenant(s) : Sonand
+ a Bailleux\, Charlotte Celerier\, Ana Giordano
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Oreilles décollées\, avec ou sans bistouri
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:CPI0-02@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T153000
+DTEND:20270128T163000
+SUMMARY:Prise en charge des nodules et des cancers thyroïdiens
+LOCATION:Auditorium Lumière - Niv. 1 - Palais des Festivals et des Congr
+ ès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Cancérologie\, Chirurgie Face & Co
+ u\, Laryngo-phoniatrie\nModérateur(s) : Alexandre Bozec\, Gregoire D'And
+ rea\nIntervenant(s) : Abir Al Ghuzlan\, Danielle Benisvy\, Alexandre Boze
+ c\, Gregoire D'Andrea\, Renaud Garrel\, Dana Hartl\, Julie Sanglier
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Prise en charge des nodules et des cancers thyroïdiens
+END:VALARM
+END:VEVENT
+END:VCALENDAR

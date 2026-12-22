@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AC-04@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T140000
+DTEND:20270128T150000
+SUMMARY:ROG : élargir le champ des possibles
+LOCATION:Salle Chirurgie Orale - Niv. 3 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Chirurgie Orale / Chirurgie Maxillo Faciale\nThè
+ me : Chirurgie Orale\nIntervenant(s) : Alice Guyon\, Mickael Samama
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:ROG : élargir le champ des possibles
+END:VALARM
+END:VEVENT
+END:VCALENDAR

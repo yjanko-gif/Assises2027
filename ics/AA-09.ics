@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AA-09@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T113000
+DTEND:20270129T123000
+SUMMARY:Variabilité de l’effet d’occlusion et optimisation du couplag
+ e acoustique
+LOCATION:Salle Audioprothèse - Niv. -1 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Audioprothèse\nThème : Audioprothèse\nInterven
+ ant(s) : Christian Brocard\, Sébastien Schmerber
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Variabilité de l’effet d’occlusion et optimisation du cou
+ plage acoustique
+END:VALARM
+END:VEVENT
+END:VCALENDAR

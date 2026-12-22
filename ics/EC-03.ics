@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:EC-03@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T100000
+DTEND:20270129T110000
+SUMMARY:En consultation d’obstruction nasale
+LOCATION:Salle 8 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Rhinologie\nIntervenant(s) : Cléme
+ ntine Daveau\, Ludovic De Gabory\, Justin Michel
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:En consultation d’obstruction nasale
+END:VALARM
+END:VEVENT
+END:VCALENDAR

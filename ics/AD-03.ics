@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AD-03@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T113000
+DTEND:20270128T123000
+SUMMARY:Dent manquante : jusqu’où peut-on éviter l’implant ?
+LOCATION:Salle Orthodontie & Chir. orthognathique - Niv. 3 - Palais des Fe
+ stivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : Orthodontie et Chirurgie Orthognathique / Chirurg
+ ie Maxillo Faciale\nThème : Orthodontie & chirurgie orthognathique\nInte
+ rvenant(s) : Lou Déon\, Julien Strippoli
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Dent manquante : jusqu’où peut-on éviter l’implant ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:CPI0-04@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T153000
+DTEND:20270129T163000
+SUMMARY:À partir de l’imagerie en rhinologie
+LOCATION:Auditorium Lumière - Niv. 1 - Palais des Festivals et des Congr
+ ès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Rhinologie\nModérateur(s) : Floren
+ t Carsuzaa\nIntervenant(s) : Florent Carsuzaa\, Clémentine Daveau\, Thom
+ as Radulesco\, Charles Raffaelli
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:À partir de l’imagerie en rhinologie
+END:VALARM
+END:VEVENT
+END:VCALENDAR

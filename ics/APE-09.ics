@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:APE-09@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T113000
+DTEND:20270129T123000
+SUMMARY:Rhinoplastie de préservation pour débutants
+LOCATION:Salle Plastique & Esthétique - Niv. 5 - Palais des Festivals et 
+ des Congrès\, Cannes
+DESCRIPTION:Catégorie : Plastique et Esthétique / Chirurgie Maxillo Faci
+ ale\nThème : Plastique & Esthétique\nIntervenant(s) : Yves Saban
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Rhinoplastie de préservation pour débutants
+END:VALARM
+END:VEVENT
+END:VCALENDAR

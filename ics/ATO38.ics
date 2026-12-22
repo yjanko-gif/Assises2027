@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO38@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T170000
+DTEND:20270128T180000
+SUMMARY:Comment éviter les pièges diagnostiques devant une tuméfaction 
+ cervicale ?
+LOCATION:Salle 4 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Cancérologie\, Chirurgie Face & Co
+ u\, Laryngo-phoniatrie\nIntervenant(s) : Sylvain Morinière\, Pierre Phil
+ ouze
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Comment éviter les pièges diagnostiques devant une tuméfact
+ ion cervicale ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

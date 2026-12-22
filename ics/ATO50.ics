@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO50@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T083000
+DTEND:20270128T093000
+SUMMARY:Syndrome du nez vide : comment l’assumer et le prendre en charge
+LOCATION:Salle 9 - Niv. 3 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Rhinologie\nIntervenant(s) : Justin
+  Michel
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Syndrome du nez vide : comment l’assumer et le prendre en ch
+ arge
+END:VALARM
+END:VEVENT
+END:VCALENDAR

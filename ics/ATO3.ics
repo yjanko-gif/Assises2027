@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO3@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270130T100000
+DTEND:20270130T110000
+SUMMARY:Les surdités de l’enfant : de l’orthophonie à l’implantati
+ on cochléaire
+LOCATION:Salle 2 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Orthophonie\nThème : Pédiatrie\nIntervena
+ nt(s) : Coralie Brosse\, Stéphane Roman
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Les surdités de l’enfant : de l’orthophonie à l’implan
+ tation cochléaire
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AE-07@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T083000
+DTEND:20270129T093000
+SUMMARY:La maladie de Menière : du diagnostic positif au diagnostic diff
+ érentiel
+LOCATION:Salle Equilibre - Niv. 4 - Palais des Festivals et des Congrès\,
+  Cannes
+DESCRIPTION:Catégorie : Equilibre\nThème : Equilibre\nIntervenant(s) : P
+ ierre Bertholon
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:La maladie de Menière : du diagnostic positif au diagnostic d
+ ifférentiel
+END:VALARM
+END:VEVENT
+END:VCALENDAR

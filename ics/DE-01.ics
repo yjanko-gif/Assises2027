@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:DE-01@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T113000
+DTEND:20270128T123000
+SUMMARY:Implants en conduction osseuse : choisir le bon patient\, le bon d
+ ispositif\, la bonne technique
+LOCATION:Auditorium Lumière - Niv. 1 - Palais des Festivals et des Congr
+ ès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Otologie\nModérateur(s) : Damien B
+ onnard\nIntervenant(s) : Damien Bonnard\, Charlotte Celerier\, Arnaud Dev
+ eze\, Jérôme Nevoux
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Implants en conduction osseuse : choisir le bon patient\, le b
+ on dispositif\, la bonne technique
+END:VALARM
+END:VEVENT
+END:VCALENDAR

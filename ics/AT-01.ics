@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AT-01@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T140000
+DTEND:20270128T150000
+SUMMARY:Polygraphie ventilatoire : perfectionnez votre interprétation - a
+ vec la participation de RESMED
+LOCATION:Salle 6 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Polygraphie ventilatoire : perfectionnez votre interprétation
+  - avec la participation de RESMED
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO28@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T140000
+DTEND:20270128T150000
+SUMMARY:Le curage cervical en 2027 : quelles indications\, quelles aires g
+ anglionnaires et pourquoi ?
+LOCATION:Salle 8 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Chirurgie Maxillo Faciale\nThème : Cancér
+ ologie\, Chirurgie Face & Cou\, Laryngo-phoniatrie\nIntervenant(s) : Sylv
+ ain Morinière\, Sébastien Vergez
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Le curage cervical en 2027 : quelles indications\, quelles air
+ es ganglionnaires et pourquoi ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

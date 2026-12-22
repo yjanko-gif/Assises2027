@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO87@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T083000
+DTEND:20270129T093000
+SUMMARY:Pathologies acquises du conduit auditif externe : que faire pour f
+ aciliter l’appareillage
+LOCATION:Salle 1 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Otologie\nIntervenant(s) : Karine A
+ ubry\, Philippe Bordure
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pathologies acquises du conduit auditif externe : que faire po
+ ur faciliter l’appareillage
+END:VALARM
+END:VEVENT
+END:VCALENDAR

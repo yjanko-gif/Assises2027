@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AT-109@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270130T100000
+DTEND:20270130T110000
+SUMMARY:Le Blocage du canal endolymphatique pour la maladie de Ménière r
+ éfractaire: est-ce que c’est vrai que ça ne fonctionne pas? Qui dit o
+ ui? Qui dit non?
+LOCATION:Salle 7 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Otologie\nIntervenant(s) : Issam Sa
+ liba
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Le Blocage du canal endolymphatique pour la maladie de Méniè
+ re réfractaire: est-ce que c’est vrai que ça ne fonctionne pas? Qui d
+ it oui? Qui dit non?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

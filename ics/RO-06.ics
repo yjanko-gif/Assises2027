@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:RO-06@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T170000
+DTEND:20270128T180000
+SUMMARY:Atelier Rééducation oro-faciale 6
+LOCATION:Rééducation oro-faciale - Niv. 3 - Palais des Festivals et des 
+ Congrès\, Cannes
+DESCRIPTION:Catégorie : Rééducation oro-faciale\nThème : Rééducation
+  oro-faciale\nIntervenant(s) : Noémie Periat\, Caroline Alvarado\, Louis
+  Brochet\, Mathieu Pages
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Atelier Rééducation oro-faciale 6
+END:VALARM
+END:VEVENT
+END:VCALENDAR

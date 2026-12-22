@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO53@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T153000
+DTEND:20270128T163000
+SUMMARY:La chirurgie du papillome inversé : nouveautés et bonnes pratiqu
+ es
+LOCATION:Salle 1 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Rhinologie\nIntervenant(s) : Cléme
+ ntine Daveau
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:La chirurgie du papillome inversé : nouveautés et bonnes pra
+ tiques
+END:VALARM
+END:VEVENT
+END:VCALENDAR

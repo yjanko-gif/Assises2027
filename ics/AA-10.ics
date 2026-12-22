@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AA-10@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T140000
+DTEND:20270129T150000
+SUMMARY:J’entends bien mais je ne comprends pas : de l’évaluation cli
+ nique à la solution prothétique
+LOCATION:Salle Audioprothèse - Niv. -1 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Audioprothèse\nThème : Audioprothèse\nInterven
+ ant(s) : François-Xavier Betolaud\, Jérôme Bourien\, Xavier Dubernard\
+ , Arthur Seidermann
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:J’entends bien mais je ne comprends pas : de l’évaluation
+  clinique à la solution prothétique
+END:VALARM
+END:VEVENT
+END:VCALENDAR

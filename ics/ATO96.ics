@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO96@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270130T111500
+DTEND:20270130T121500
+SUMMARY:Quand demander un scanner des rochers ou une IRM en otologie de vi
+ lle ? Rédiger sa prescription\, communication avec le radiologue\, savoi
+ r lire l’imagerie pour l’ORL
+LOCATION:Salle 5 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Otologie\nIntervenant(s) : Nicolas 
+ Guevara\, Charles Raffaelli
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Quand demander un scanner des rochers ou une IRM en otologie d
+ e ville ? Rédiger sa prescription\, communication avec le radiologue\, s
+ avoir lire l’imagerie pour l’ORL
+END:VALARM
+END:VEVENT
+END:VCALENDAR

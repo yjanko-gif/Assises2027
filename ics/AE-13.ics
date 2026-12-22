@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AE-13@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270130T083000
+DTEND:20270130T093000
+SUMMARY:Contributions des VEMP en otoneurologie
+LOCATION:Salle Audioprothèse - Niv. -1 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Equilibre\nThème : Equilibre\nIntervenant(s) : Q
+ uentin Legois\, Mikhael Makhoul
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Contributions des VEMP en otoneurologie
+END:VALARM
+END:VEVENT
+END:VCALENDAR

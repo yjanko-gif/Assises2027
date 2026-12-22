@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO77@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T113000
+DTEND:20270128T123000
+SUMMARY:Récupération olfactive et injections de Plasma Riche En Plaquett
+ e : premiers résultats
+LOCATION:Salle 3 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Orthophonie\nThème : Orthophonie\nInterven
+ ant(s) : Luna Denoix\, Maxime Fieux
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Récupération olfactive et injections de Plasma Riche En Plaq
+ uette : premiers résultats
+END:VALARM
+END:VEVENT
+END:VCALENDAR

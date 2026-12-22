@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:SY-01_1@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T124500
+DTEND:20270128T134500
+SUMMARY:Indications complexes : comment appareiller aujourd’hui ?
+LOCATION:Salle 1 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : Session Sponsor / ORL\nThème : Session Sponsor
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Indications complexes : comment appareiller aujourd’hui ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

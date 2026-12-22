@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO27@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T100000
+DTEND:20270128T110000
+SUMMARY:Cancers de la tête et du cou et pièges diagnostiques : comment n
+ e plus passer à côté ?
+LOCATION:Salle 9 - Niv. 3 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Chirurgie Maxillo Faciale\nThème : Cancér
+ ologie\, Chirurgie Face & Cou\, Laryngo-phoniatrie\nIntervenant(s) : Agn
+ ès Dupret-Boriès
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Cancers de la tête et du cou et pièges diagnostiques : comme
+ nt ne plus passer à côté ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

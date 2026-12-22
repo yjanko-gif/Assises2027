@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AI-03@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T113000
+DTEND:20270128T123000
+SUMMARY:L’implant cochléaire : passé\, présent\, futur
+LOCATION:Salle Implants Auditifs - Niv. -1 - Palais des Festivals et des C
+ ongrès\, Cannes
+DESCRIPTION:Catégorie : Audioprothèse\nThème : Audioprothèse\nInterven
+ ant(s) : Raphaele Quatre\, Philippine Toulemonde
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:L’implant cochléaire : passé\, présent\, futur
+END:VALARM
+END:VEVENT
+END:VCALENDAR

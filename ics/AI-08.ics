@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AI-08@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T100000
+DTEND:20270129T110000
+SUMMARY:L'orthophoniste face à la surdité sévère de l'adulte : parcour
+ s de soins\, rééducation péri-implantatoire et coordination ville-hôp
+ ital
+LOCATION:Salle Implants Auditifs - Niv. -1 - Palais des Festivals et des C
+ ongrès\, Cannes
+DESCRIPTION:Catégorie : Audioprothèse / Orthophonie\nThème : Audioproth
+ èse\nIntervenant(s) : Stéphane Gargula\, Isabelle Goumy\, Sophie Maudui
+ t
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:L'orthophoniste face à la surdité sévère de l'adulte : par
+ cours de soins\, rééducation péri-implantatoire et coordination ville-
+ hôpital
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO2@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T140000
+DTEND:20270129T150000
+SUMMARY:Réhabilitation auditive des surdités asymétriques de l’enfant
+  : quelles solutions en 2027 ?
+LOCATION:Salle 5 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Pédiatrie\nIntervenant(s) : Laura 
+ Fauquier\, Rémi Marianowski\, Stéphane Roman
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Réhabilitation auditive des surdités asymétriques de l’en
+ fant : quelles solutions en 2027 ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

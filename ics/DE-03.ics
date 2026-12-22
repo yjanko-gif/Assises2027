@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:DE-03@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T100000
+DTEND:20270129T110000
+SUMMARY:Apport des outils de détection des glandes parathyroïdes en chir
+ urgie thyroïdienne et parathyroïdienne
+LOCATION:Auditorium Lumière - Niv. 1 - Palais des Festivals et des Congr
+ ès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Cancérologie\, Chirurgie Face & Co
+ u\, Laryngo-phoniatrie\nModérateur(s) : Dana Hartl\nIntervenant(s) : Ale
+ xandre Bozec\, Gregoire D'Andrea\, Dana Hartl\, Pouya Mahdyoun
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Apport des outils de détection des glandes parathyroïdes en 
+ chirurgie thyroïdienne et parathyroïdienne
+END:VALARM
+END:VEVENT
+END:VCALENDAR

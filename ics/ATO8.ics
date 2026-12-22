@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO8@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T100000
+DTEND:20270128T110000
+SUMMARY:Septoplastie nasale de la naissance à l’adolescence : permis d
+ ’opérer ?
+LOCATION:Salle 1 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Chirurgie Maxillo Faciale\nThème : Pédiat
+ rie\nIntervenant(s) : Eric Moreddu
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Septoplastie nasale de la naissance à l’adolescence : permi
+ s d’opérer ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

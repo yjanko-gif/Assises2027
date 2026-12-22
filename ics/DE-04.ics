@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:DE-04@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T140000
+DTEND:20270129T150000
+SUMMARY:Ganglions\, adénites et adénites collectées
+LOCATION:Auditorium Lumière - Niv. 1 - Palais des Festivals et des Congr
+ ès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Pédiatrie\nModérateur(s) : Eric M
+ oreddu\nIntervenant(s) : Yohan Gallois\, Ana Giordano\, Eric Moreddu\, Fr
+ ançois Simon
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Ganglions\, adénites et adénites collectées
+END:VALARM
+END:VEVENT
+END:VCALENDAR

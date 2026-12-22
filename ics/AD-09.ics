@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AD-09@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T140000
+DTEND:20270129T150000
+SUMMARY:Des outils pour améliorer la collaboration orthodontico-chirurgic
+ ale : planification numérique et chantons1-2-3. Parlons le même langage
+ .
+LOCATION:Salle Orthodontie & Chir. orthognathique - Niv. 3 - Palais des Fe
+ stivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : Orthodontie et Chirurgie Orthognathique / Chirurg
+ ie Maxillo Faciale\nThème : Orthodontie & chirurgie orthognathique\nInte
+ rvenant(s) : Camille Lacaule\, Mathieu Laurentjoye
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Des outils pour améliorer la collaboration orthodontico-chiru
+ rgicale : planification numérique et chantons1-2-3. Parlons le même lan
+ gage.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

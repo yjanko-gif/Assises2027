@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AT-7_10@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T083000
+DTEND:20270129T093000
+SUMMARY:Evolution de la Responsabilité Médicale et Place de l'IA : ce qu
+ 'il faut connaitre pour l’ORL
+LOCATION:Salle 7 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Divers\nIntervenant(s) : Jean Jacqu
+ es Mambie
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Evolution de la Responsabilité Médicale et Place de l'IA : c
+ e qu'il faut connaitre pour l’ORL
+END:VALARM
+END:VEVENT
+END:VCALENDAR

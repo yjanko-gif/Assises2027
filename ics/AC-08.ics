@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AC-08@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T113000
+DTEND:20270129T123000
+SUMMARY:Session « Jeunes talents »
+LOCATION:Salle Chirurgie Orale - Niv. 3 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Chirurgie Orale / Chirurgie Maxillo Faciale\nThè
+ me : Chirurgie Orale\nIntervenant(s) : Quentin Bochet\, Cyril Debortoli\,
+  Estelle Demes
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Session « Jeunes talents »
+END:VALARM
+END:VEVENT
+END:VCALENDAR

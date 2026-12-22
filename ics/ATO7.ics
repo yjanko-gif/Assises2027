@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO7@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T170000
+DTEND:20270129T180000
+SUMMARY:De la poche de rétraction au cholestéatome de l’enfant : parti
+ cularités de prise en charge
+LOCATION:Salle 2 - Niv. -1 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL\nThème : Pédiatrie\nIntervenant(s) : Emmanu
+ el Lescanne\, François Simon
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:De la poche de rétraction au cholestéatome de l’enfant : p
+ articularités de prise en charge
+END:VALARM
+END:VEVENT
+END:VCALENDAR

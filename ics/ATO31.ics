@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ATO31@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T083000
+DTEND:20270129T093000
+SUMMARY:Quelles alternatives aux lambeaux libres en chirurgie reconstructi
+ ve cervico-faciale ?
+LOCATION:Salle 9 - Niv. 3 - Palais des Festivals et des Congrès\, Cannes
+DESCRIPTION:Catégorie : ORL / Chirurgie Maxillo Faciale\nThème : Cancér
+ ologie\, Chirurgie Face & Cou\, Laryngo-phoniatrie\nIntervenant(s) : Emma
+ nuel Babin\, Vianney Bastit
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Quelles alternatives aux lambeaux libres en chirurgie reconstr
+ uctive cervico-faciale ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:CPIS-01@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T170000
+DTEND:20270128T180000
+SUMMARY:Chirurgie du SAHOS de l'analyse dynamique aux stratégies multilev
+ el : cas interactifs
+LOCATION:Salle Sommeil - Niv. 3 - Palais des Festivals et des Congrès\, C
+ annes
+DESCRIPTION:Catégorie : Sommeil / Chirurgie Maxillo Faciale\nThème : Som
+ meil\nModérateur(s) : Valentin Favier\nIntervenant(s) : Laure Allali\, I
+ hab Atallah\, Émilie Bequignon\, Valentin Favier\, Romain Luscan
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Chirurgie du SAHOS de l'analyse dynamique aux stratégies mult
+ ilevel : cas interactifs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AU-01@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T083000
+DTEND:20270128T093000
+SUMMARY:Thérapies innovantes de la surdité : revue des approches de thé
+ rapie génique\, cellulaire et médicamenteuse pour la surdité neurosens
+ orielle
+LOCATION:Salle Audiologie - Niv. -1 - Palais des Festivals et des Congrès
+ \, Cannes
+DESCRIPTION:Catégorie : Audioprothèse\nThème : Audioprothèse\nInterven
+ ant(s) : Sophie Boucher\, Ghizlene Lahlou
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Thérapies innovantes de la surdité : revue des approches de 
+ thérapie génique\, cellulaire et médicamenteuse pour la surdité neuro
+ sensorielle
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:ACOC_2@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270129T170000
+DTEND:20270129T180000
+SUMMARY:Session Les Tutos Chirurgie Orale - Orthodontie
+LOCATION:Salle Chirurgie Orale - Niv. 3 - Palais des Festivals et des Cong
+ rès\, Cannes
+DESCRIPTION:Catégorie : Chirurgie Orale / Orthodontie et Chirurgie Orthog
+ nathique / Chirurgie Maxillo Faciale\nIntervenant(s) : Quentin Bochet\, R
+ omain Castro\, Cyril Debortoli\, Elsa Eskenazi-Solal\, Louis Huault\, Cam
+ ille Lacaule\, Mathieu Laurentjoye\, Emmanuel Racy\, Mehdi Sersab
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Session Les Tutos Chirurgie Orale - Orthodontie
+END:VALARM
+END:VEVENT
+END:VCALENDAR

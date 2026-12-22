@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:RO-05@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T153000
+DTEND:20270128T163000
+SUMMARY:Atelier « TAP ou taping en traumatologie » avec manipulation K-T
+ ape
+LOCATION:Rééducation oro-faciale - Niv. 3 - Palais des Festivals et des 
+ Congrès\, Cannes
+DESCRIPTION:Catégorie : Rééducation oro-faciale\nThème : Rééducation
+  oro-faciale\nIntervenant(s) : Chloé Bayol\, Isabelle Breton\, Stéphani
+ e Trichot
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Atelier « TAP ou taping en traumatologie » avec manipulation
+  K-Tape
+END:VALARM
+END:VEVENT
+END:VCALENDAR

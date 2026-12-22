@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Assises Face et Cou 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Assises Face et Cou 2027
+BEGIN:VEVENT
+UID:AI-05@assises2027
+DTSTAMP:20261222T000000Z
+DTSTART:20270128T153000
+DTEND:20270128T163000
+SUMMARY:Réhabilitation auditive chez l’adulte par implant à ancrage os
+ seux ou implant d’oreille moyenne dans les surdités de transmission ou
+  mixtes : quel dispositif proposer ?
+LOCATION:Salle Implants Auditifs - Niv. -1 - Palais des Festivals et des C
+ ongrès\, Cannes
+DESCRIPTION:Catégorie : Audioprothèse\nThème : Audioprothèse\nInterven
+ ant(s) : Isabelle Mosnier\, Fabien Seldran
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Réhabilitation auditive chez l’adulte par implant à ancrag
+ e osseux ou implant d’oreille moyenne dans les surdités de transmissio
+ n ou mixtes : quel dispositif proposer ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR
