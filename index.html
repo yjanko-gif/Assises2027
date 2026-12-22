@@ -47,7 +47,7 @@ main{padding:10px 12px 20px;}
 .calbtn{margin-top:12px;background:var(--accent2);color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer;}
 .hide{display:none!important;}
 .empty{text-align:center;color:var(--text2);padding:30px 20px;font-size:14px;}
-body.favmode .fbar,body.favmode .cats{display:none;}
+body.favmode .fbar,body.favmode .cats,body.searching .fbar,body.searching .cats{display:none;}
 body.favmode .card:not(.favsel){display:none!important;}
 body.favmode .days label{background:rgba(255,255,255,.14)!important;color:#fff!important;}
 .card.overlap-warn{outline:2px solid #e05000;outline-offset:-2px;}
@@ -250,23 +250,54 @@ body.favmode #favtab,#favtab.active{background:#fff!important;color:#0e3a5f!impo
 <script>
 (function(){
 try{
-var APP_VERSION="2027.01-1";
+var APP_VERSION="2027.01-2";
 var cards=[].slice.call(document.querySelectorAll(".card"));
 function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
 
 // ----- recherche -----
 var sb=document.getElementById("search");
+var sSaved=[];
+function enterSearch(){
+  if(document.body.classList.contains("searching"))return;
+  sSaved=[].slice.call(document.querySelectorAll("input.rd:checked")).map(function(i){return i.id;});
+  sSaved.forEach(function(id){document.getElementById(id).checked=false;});
+  document.body.classList.add("searching");
+}
+function leaveSearch(){
+  if(!document.body.classList.contains("searching"))return;
+  document.body.classList.remove("searching");
+  sSaved.forEach(function(id){var e=document.getElementById(id);if(e)e.checked=true;});
+  sSaved=[];
+}
+function updDays(){
+  [].slice.call(document.querySelectorAll("section.day")).forEach(function(s){
+    var any=[].slice.call(s.querySelectorAll(".card")).some(function(c){return !c.classList.contains("hide");});
+    s.classList.toggle("hide",!any);
+  });
+}
 if(sb){
   sb.style.display="block";
   var inp=sb.querySelector("input");
   inp.addEventListener("input",function(){
     var q=norm(inp.value).trim().split(/\s+/).filter(Boolean);
+    if(document.body.classList.contains("favmode")){
+      // en mode « Mes sessions » : on ne cherche que parmi les favoris
+      cards.forEach(function(c){var s=c.getAttribute("data-s")||"";c.classList.toggle("hide",!q.every(function(w){return s.indexOf(w)>-1;}));});
+      return;
+    }
+    if(q.length)enterSearch();else leaveSearch();   // recherche sur TOUT le programme
     cards.forEach(function(c){
       var s=c.getAttribute("data-s")||"";
-      var ok=q.every(function(w){return s.indexOf(w)>-1;});
-      c.classList.toggle("hide",!ok);
+      c.classList.toggle("hide",!q.every(function(w){return s.indexOf(w)>-1;}));
     });
+    if(q.length)updDays();
+    else [].slice.call(document.querySelectorAll("section.day")).forEach(function(s){s.classList.remove("hide");});
   });
+}
+function clearSearch(){
+  if(!sb)return;
+  var i=sb.querySelector("input");
+  if(i.value){i.value="";i.dispatchEvent(new Event("input"));}
 }
 
 // ----- favoris -----
@@ -339,14 +370,16 @@ function enterFav(){
   document.body.classList.add("favmode");
 }
 function leaveFav(){
-  if(!document.body.classList.contains("favmode"))return;
+  if(!document.body.classList.contains("favmode")){clearSearch();return;}
   document.body.classList.remove("favmode");
   saved.forEach(function(id){var e=document.getElementById(id);if(e)e.checked=true;});
   favtab.classList.remove("active");
+  clearSearch();
   updEmpty();updOverlapWarnings();
 }
 favtab.addEventListener("click",function(ev){
   ev.preventDefault();
+  clearSearch();
   enterFav();favtab.classList.add("active");
   updEmpty();updOverlapWarnings();window.scrollTo(0,0);
 });
