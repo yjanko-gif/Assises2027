@@ -207,6 +207,9 @@ body.favmode #favtab,#favtab.active{background:#fff!important;color:#0e3a5f!impo
 .expo li[hidden]{display:none;}
 .expo b{white-space:nowrap;color:var(--accent);}
 .expo small{color:var(--text2);font-weight:500;}
+#rstf{display:none;width:100%;margin-top:8px;padding:9px 0;border:none;border-radius:10px;background:var(--gold);color:#082742;font-size:14px;font-weight:700;cursor:pointer;}
+#cat_all:not(:checked)~header #rstf,#fty_all:not(:checked)~header #rstf,#fro_all:not(:checked)~header #rstf{display:block;}
+body.favmode #rstf,body.searching #rstf{display:none!important;}
 </style></head><body>
 <input class="rd" type="radio" name="day" id="day0" checked>
 <input class="rd" type="radio" name="day" id="day1">
@@ -256,7 +259,7 @@ body.favmode #favtab,#favtab.active{background:#fff!important;color:#0e3a5f!impo
 <input class="rd" type="radio" name="fro" id="fro17">
 <input class="rd" type="radio" name="fro" id="fro18">
 <input class="rd" type="radio" name="fro" id="fro19">
-<header><h1>Assises Face &amp; Cou 2027</h1><div class="sub">29es Assises · Cannes · 28–30 janvier 2027</div><div class="days"><label for="day0">Jeu 28</label><label for="day1">Ven 29</label><label for="day2">Sam 30</label><a id="favtab" href="#">★ Mes sessions</a></div><div class="search" id="search"><input type="search" placeholder="Titre, orateur, salle, thème…" autocomplete="off"></div></header>
+<header><h1>Assises Face &amp; Cou 2027</h1><div class="sub">29es Assises · Cannes · 28–30 janvier 2027</div><div class="days"><label for="day0">Jeu 28</label><label for="day1">Ven 29</label><label for="day2">Sam 30</label><a id="favtab" href="#">★ Mes sessions</a></div><div class="search" id="search"><input type="search" placeholder="Titre, orateur, salle, thème…" autocomplete="off"></div><button type="button" id="rstf">✕ Enlever les filtres</button></header>
 <nav class="cats" aria-label="Catégories"><label for="cat_all">Toutes <small>264</small></label><label for="cat0" class="cc0"><i></i>ORL <small>151</small></label><label for="cat3" class="cc3"><i></i>Audioprothèse <small>40</small></label><label for="cat5" class="cc5"><i></i>Equilibre <small>15</small></label><label for="cat9" class="cc9"><i></i>Sommeil <small>13</small></label><label for="cat6" class="cc6"><i></i>Orthophonie <small>16</small></label><label for="cat8" class="cc8"><i></i>Plastique &amp; Esthétique <small>15</small></label><label for="cat2" class="cc2"><i></i>Maxillo-faciale <small>64</small></label><label for="cat7" class="cc7"><i></i>Orthodontie &amp; Orthognathique <small>14</small></label><label for="cat4" class="cc4"><i></i>Chirurgie Orale <small>14</small></label><label for="cat1" class="cc1"><i></i>Rééducation oro-faciale <small>6</small></label><label for="cat10" class="cc10"><i></i>Session Sponsor <small>10</small></label></nav>
 <details class="fbar"><summary>⚙︎ Filtres : format, salle</summary><div class="frow"><span class="flab">Format</span><div class="chips"><label for="fty_all">Tous</label><label for="fty0">Atelier</label><label for="fty1">Atelier technologique</label><label for="fty2">Cas pratiques</label><label for="fty3">Débat d&#x27;experts</label><label for="fty4">Masterclass</label><label for="fty5">En consultation</label><label for="fty6">Vidéos chirurgicales</label><label for="fty7">Tutos</label><label for="fty8">Symposium sponsor</label><label for="fty9">Workshop sponsor</label><label for="fty10">Réunion / débat</label></div><span class="flab">Salle</span><div class="chips"><label for="fro_all">Toutes</label><label for="fro0">Auditorium Lumière · Niv. 1</label><label for="fro1">Rééducation oro-faciale · Niv. 3</label><label for="fro2">Salle 1 · Niv. -1</label><label for="fro3">Salle 2 · Niv. -1</label><label for="fro4">Salle 3 · Niv. -1</label><label for="fro5">Salle 4 · Niv. -1</label><label for="fro6">Salle 5 · Niv. -1</label><label for="fro7">Salle 6 · Niv. -1</label><label for="fro8">Salle 7 · Niv. -1</label><label for="fro9">Salle 8 · Niv. -1</label><label for="fro10">Salle 9 · Niv. 3</label><label for="fro11">Salle Audiologie · Niv. -1</label><label for="fro12">Salle Audioprothèse · Niv. -1</label><label for="fro13">Salle Chirurgie Orale · Niv. 3</label><label for="fro14">Salle Equilibre · Niv. 4</label><label for="fro15">Salle Implants Auditifs · Niv. -1</label><label for="fro16">Salle Orthodontie &amp; Chir. orthognathique · Niv. 3</label><label for="fro17">Salle Plastique &amp; Esthétique · Niv. 5</label><label for="fro18">Salle Sommeil · Niv. 3</label><label for="fro19">Salle W1 · Niv. 3</label></div></div></details>
 <details class="plans"><summary>🗺 Plans : salles et exposition</summary><h3>Niveau -1</h3><label class="pzoom"><input type="checkbox"><img src="plans/niveau-moins1.jpg" width="1132" height="1379" loading="lazy" alt="Plan Niveau -1"></label><h3>Niveau 3</h3><label class="pzoom"><input type="checkbox"><img src="plans/niveau-3.jpg" width="1011" height="1125" loading="lazy" alt="Plan Niveau 3"></label></details>
@@ -266,7 +269,7 @@ body.favmode #favtab,#favtab.active{background:#fff!important;color:#0e3a5f!impo
 <script>
 (function(){
 try{
-var APP_VERSION="2027.01-3";
+var APP_VERSION="2027.01-4";
 var cards=[].slice.call(document.querySelectorAll(".card"));
 function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
 
@@ -447,4 +450,11 @@ setTimeout(function(){
 function n(t){return t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();}
 q.addEventListener("input",function(){var v=n(q.value.trim());
 [].forEach.call(document.querySelectorAll(".expo li"),function(l){l.hidden=n(l.textContent).indexOf(v)<0;});});})();
+</script><script>
+(function(){var b=document.getElementById("rstf");if(!b)return;
+b.addEventListener("click",function(){
+["cat_all","fty_all","fro_all"].forEach(function(id){document.getElementById(id).checked=true;});
+[].forEach.call(document.querySelectorAll("details.fbar,details.plans"),function(d){d.open=false;});
+[].forEach.call(document.querySelectorAll(".cats,.chips"),function(e){e.scrollLeft=0;});
+window.scrollTo(0,0);});})();
 </script></body></html>
