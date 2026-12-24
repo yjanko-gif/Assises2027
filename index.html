@@ -222,6 +222,7 @@ body.favmode #rstf,body.searching #rstf{display:none!important;}
 #loc img{display:block;width:100%;height:auto;}
 #loc .ring{position:absolute;aspect-ratio:1;border:4px solid #e0103a;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 3px #fff;animation:pl 1.2s ease-in-out infinite;pointer-events:none;}
 @keyframes pl{50%{transform:translate(-50%,-50%) scale(1.25);}}
+body.searching .plans{display:none!important;}
 </style></head><body>
 <input class="rd" type="radio" name="day" id="day0" checked>
 <input class="rd" type="radio" name="day" id="day1">
@@ -281,7 +282,7 @@ body.favmode #rstf,body.searching #rstf{display:none!important;}
 <script>
 (function(){
 try{
-var APP_VERSION="2027.01-6";
+var APP_VERSION="2027.01-7";
 var cards=[].slice.call(document.querySelectorAll(".card"));
 function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
 
@@ -505,4 +506,7 @@ function show(n,f){
   det.appendChild(b);
 });
 })();
-</script><script src="ici.js"></script></body></html>
+</script><script src="ici.js"></script><script>
+(function(){var i=document.querySelector("#search input");if(!i)return;
+i.addEventListener("input",function(){if(i.value.trim())window.scrollTo(0,0);});})();
+</script></body></html>
